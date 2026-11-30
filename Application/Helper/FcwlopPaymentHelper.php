@@ -208,7 +208,7 @@ class FcwlopPaymentHelper
         $oParams->setCountryCode($this->fcwlopGetShopCountryCode());
         $oParams->setCurrencyCode($this->fcwlopGetShopCurrency()->name);
         if ($blSkipFieldData) {
-            $oParams->addHide(['fields']);
+            $oParams->setHide(['fields']);
         }
 
         return $oApi->products()->getPaymentProducts($oParams)->getPaymentProducts();
