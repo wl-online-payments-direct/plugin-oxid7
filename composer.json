@@ -1,5 +1,5 @@
 {
-  "name": "fatchip-gmbh/fcwlop",
+  "name": "wl-online-payments-direct/plugin-oxid7",
   "description": "Worldline Online Payment direct",
   "type": "oxideshop-module",
   "keywords": [
@@ -9,7 +9,7 @@
     "payment"
   ],
   "homepage": "https://worldline.com/",
-  "version": "1.0.0",
+  "version": "1.1.1",
   "license": [
     "LGPL-3.0-only"
   ],
