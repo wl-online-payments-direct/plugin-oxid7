@@ -23,7 +23,7 @@ $aModule = [
         'en' => 'Description',
     ],
     'thumbnail'     => 'img/wordline_logo.svg',
-    'version'       => '1.0.0',
+    'version'       => '1.2.0',
     'author'        => 'FATCHIP GmbH',
     'url'           => 'https://www.fatchip.de/',
     'email'         => 'kontakt@fatchip.de',
