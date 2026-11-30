@@ -13,6 +13,9 @@
   "license": [
     "LGPL-3.0-only"
   ],
+  "require": {
+    "wl-online-payments-direct/sdk-php": "^14.0"
+  },
   "extra": {
     "oxideshop": {
       "target-directory": "wl-online-payments-direct/plugin-oxid7"
